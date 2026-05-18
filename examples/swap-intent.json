@@ -1,0 +1,9 @@
+{
+  "action": "swap",
+  "chain": "base",
+  "fromToken": "USDC",
+  "toToken": "ETH",
+  "amountUsd": "100.00",
+  "slippageBps": 50,
+  "solver": "cow-swap"
+}

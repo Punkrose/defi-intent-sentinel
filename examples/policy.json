@@ -1,0 +1,10 @@
+{
+  "allowedActions": ["swap", "bridge", "approve", "mint"],
+  "allowedChains": ["base", "ethereum", "arbitrum"],
+  "allowedTokens": ["USDC", "ETH", "WETH"],
+  "maxSlippageBps": 100,
+  "maxNotionalUsd": "500.00",
+  "allowedSolvers": ["cow-swap", "1inch", "odos"],
+  "allowUnlimitedApprovals": false,
+  "allowedBridgeDestinations": ["base", "arbitrum"]
+}

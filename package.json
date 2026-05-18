@@ -1,0 +1,27 @@
+{
+  "name": "defi-intent-sentinel",
+  "version": "0.1.0",
+  "description": "Risk checker for DeFi intents before swaps, bridges, approvals, and solver execution.",
+  "type": "module",
+  "bin": {
+    "defi-intent-sentinel": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js check examples/swap-intent.json --policy examples/policy.json"
+  },
+  "keywords": [
+    "defi",
+    "intent",
+    "solver",
+    "account-abstraction",
+    "swap",
+    "bridge",
+    "crypto-risk"
+  ],
+  "author": "Hades",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
